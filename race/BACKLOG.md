@@ -1,7 +1,7 @@
 # Race to the Moon — Backlog
 
 **Status** `NOW` · `NEXT` · `LATER` · `BLOCKED` · `DONE` · `CANCELLED` (with a reason).
-**Owner** `JEFF` needs a key or a decision · `CLAUDE` code · `BOTH`. **Size** `S`/`M`/`L`/`XL`.
+**Owner** `JEFF` needs a key or a decision · `CLAUDE` code. **Size** `S`/`M`/`L`/`XL`.
 
 > A single-file browser racer — pick a winner, watch them race. One self-contained
 > `index.html`, no external requests, no build, `localStorage` only, which is what lets it be

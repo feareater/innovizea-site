@@ -1,7 +1,7 @@
 # innovizea.com — Backlog
 
 **Status** `NOW` · `NEXT` · `LATER` · `BLOCKED` · `DONE` · `CANCELLED` (with a reason).
-**Owner** `JEFF` needs console access or a decision · `CLAUDE` code · `BOTH`. **Size** `S`/`M`/`L`/`XL`.
+**Owner** `JEFF` needs console access or a decision · `CLAUDE` code. **Size** `S`/`M`/`L`/`XL`.
 
 > The live public site for Innovizea LLC — consulting, the product hub, the app privacy
 > policies, support, and `app-ads.txt`. Static HTML/CSS, no build, served by **GitHub Pages**
@@ -113,30 +113,6 @@ The test that skips DNS entirely:
 ---
 
 ## EPIC-3 · Content
-
-### SITE-6 · The consulting page carries no evidence
-**Status** LATER · **Owner** JEFF · **Size** M
-
-The site leads with consulting and lists products below, but consulting is the one section with
-nothing behind it — no case studies, no named engagements, no indication of how work is scoped
-or priced. Every product card at least links to a live listing someone can go and look at.
-
-A lead section should be the best-evidenced one on the page. Either give it that evidence, or
-let the products lead.
-
-### SITE-7 · Adding a Card Shark game is a documented manual ritual
-**Status** LATER · **Owner** CLAUDE · **Size** S
-
-Drop a 192px WebP into `assets/icons/`, copy an existing `<li class="game">`, update name/tag/
-package id — with each game's `app.json` under `CardShark-Suite/` as the source of truth for
-names and packages.
-
-Thirteen games in and it is still hand-copied, so the site can silently disagree with the suite
-about a package id. Generating the list from the `app.json` files would make that impossible.
-
-⚠ There is no `sharp` or ImageMagick on this machine. The working downscale recipe is headless
-Chrome via `puppeteer-core` (borrow `Sequence Puzzle/tools/browser.mjs`, which needs
-`pipe: true` because TCP to the devtools port is blocked here) plus `canvas.toDataURL('image/webp')`.
 
 ### SITE-8 · The Choptick pages claimed a private beta and an Android app
 **Status** DONE · **Owner** CLAUDE · **Size** S
