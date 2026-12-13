@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gemlight: Bend the Light — Innovizea LLC</title>
+<meta name="description" content="Gemlight is a calm light puzzle for Android: turn mirrors and prisms so white light splits into colour and every gem glows. Fewer pieces, more stars.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="/favicon.ico?v=drydock" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg?v=drydock" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=drydock">
+<meta property="og:title" content="Gemlight: Bend the Light">
+<meta property="og:description" content="Bend white light into colour and light every gem. Fewer pieces, more stars.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://innovizea.com/gemlight.html">
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/mark.svg?v=drydock" alt="" width="26" height="26"><span>INNOVIZEA</span></a>
+    <nav>
+      <a href="consulting.html">Consulting</a>
+      <a href="/#products">Products</a>
+      <a href="support.html">Support</a>
+      <a href="policies.html">Privacy</a>
+    </nav>
+  </header>
+
+  <!-- JEFF: Gemlight is in Play testing, so there is no store link yet, the same as Thunk.
+       When it reaches production, add a Google Play .cta and drop the "In testing" badge.
+
+       THE DEMO IS HELD BACK (Jeff, 2026-12-12). In a browser the board draws as a 16px-wide
+       column: the board column has no width inside a row flex, in the game itself (its store
+       screenshots show the same squeeze). Once that is fixed in Games/Gemlight, publish the
+       demo at /gemlight/play/ the same way as Klackity's and PollenPop's (a plain `vite build`
+       with VITE_NO_SYNC=1, PLAY_TEST_ADS=1 and the Firebase values blanked), pin
+       `gemlight/play/** -text` in .gitattributes, and put back the .cta, the .demo-note and
+       the "Playable demo" badge.
+
+       SCREENSHOTS ARE OFF too (Jeff, 2026-12-12): three of the four store shots showed the
+       same squeezed board. When the game is fixed, take new store screenshots, make 420px
+       WebPs as assets/shots/gemlight-1..4.webp, and put back an "Inside Gemlight" section
+       with a .shots strip before "What makes it different", the same as klackity.html. -->
+
+  <section class="hero">
+    <p class="eyebrow">Gemlight: Bend the Light · Android</p>
+    <h1>Bend white light into <span class="accent" style="color:var(--gl-accent)">colour</span>, and light every gem.</h1>
+    <p>
+      A beam of white light enters the board. Turn mirrors, aim prisms and place a few pieces
+      from your tray so the light splits into red, green and blue and every gem glows in its
+      own colour. The beam is always live, so you see every change the moment you make it.
+    </p>
+    <div class="badges">
+      <span class="badge">In testing</span>
+      <span class="badge"><strong>12</strong> teaching levels</span>
+      <span class="badge">Then endless</span>
+      <span class="badge">No lives, ever</span>
+    </div>
+  </section>
+
+  <h2 class="section">What makes it different</h2>
+  <ul class="services">
+
+    <li class="service">
+      <h3>One tap, one action</h3>
+      <p>
+        Tap a mirror or prism to turn it. Pick a piece from the tray and tap a free cell to
+        place it, and pick it up again if you change your mind. That is all there is to it.
+      </p>
+    </li>
+
+    <li class="service">
+      <h3>The fewer pieces, the more stars</h3>
+      <p>
+        Every level can be finished, but the best finish uses the fewest tray pieces.
+        Rotating, retrying and taking your time never cost a star, so you can think as long as
+        you like.
+      </p>
+    </li>
+
+    <li class="service">
+      <h3>Light that behaves</h3>
+      <p>
+        Prisms split white light, mirrors turn it, filters let one colour through. Mixed gems
+        need two colours at once, star gems shine from their corners, and a lit gem passes its
+        colour on, so a chain of gems can finish a puzzle for you.
+      </p>
+    </li>
+
+    <li class="service">
+      <h3>Made for everyone</h3>
+      <p>
+        Every gem colour also has its own shape, so you never need to tell red from green to
+        play.
+      </p>
+    </li>
+
+    <li class="service">
+      <h3>Twelve lessons, then endless</h3>
+      <p>
+        Twelve short levels teach one idea at a time. Then endless mode opens, with a new board
+        every time that rises in waves of difficulty, plus a daily puzzle that is the same for
+        everyone.
+      </p>
+    </li>
+
+    <li class="service">
+      <h3>Friends and the weekly star race</h3>
+      <p>
+        Add friends with an invite link and race them over the week to gather the most stars.
+        It needs a connection, and the game plays fine without one.
+      </p>
+    </li>
+
+  </ul>
+
+  <h2 class="section">Good to know</h2>
+  <div class="callout">
+    <p>
+      Gemlight is free, and ads are the only way it earns money: an ad can appear between
+      levels, never in the middle of a puzzle. You start with 3 hints, and an optional ad earns
+      one more. Each hint costs one star on that result, never below 1.
+    </p>
+    <p>
+      Gemlight has its own privacy policy:
+      <a href="gemlight-privacy.html">Gemlight privacy policy</a>.
+    </p>
+    <p>
+      Questions or a board that looks wrong:
+      <a href="mailto:support@innovizea.com?subject=Gemlight">support@innovizea.com</a>.
+    </p>
+  </div>
+
+  <footer>
+    <span>© 2026 Innovizea LLC</span>
+    <span>
+      <a href="gemlight-privacy.html">Gemlight privacy</a> ·
+      <a href="support.html">Support</a> ·
+      <a href="mailto:support@innovizea.com">support@innovizea.com</a>
+    </span>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -48,6 +48,13 @@
   /* Rocket Scooter Race — its own cosmic palette, from race/index.html's :root. */
   --rs-accent: #FFCC33;
   --rs-wash: linear-gradient(135deg, #1a0b3a, #06061a);
+  /* The three light puzzles, each sampled from its own app icon. */
+  --gl-accent: #89E1C7;
+  --gl-wash: linear-gradient(135deg, #24264a, #0b1026);
+  --kl-accent: #F2B33D;
+  --kl-wash: linear-gradient(135deg, #ffe7a3, #d69e50);
+  --pp-accent: #FF5FAE;
+  --pp-wash: linear-gradient(135deg, #7ccfff, #843267);
 }
 
 * { box-sizing: border-box; }
@@ -272,6 +279,9 @@ h2.section .note {
 .p-choptick  { --p-accent: var(--ck-accent); --p-wash: var(--ck-wash); }
 .p-salesforce{ --p-accent: var(--sf-accent); --p-wash: var(--sf-wash); }
 .p-race      { --p-accent: var(--rs-accent); --p-wash: var(--rs-wash); }
+.p-gemlight  { --p-accent: var(--gl-accent); --p-wash: var(--gl-wash); }
+.p-klackity  { --p-accent: var(--kl-accent); --p-wash: var(--kl-wash); }
+.p-pollenpop { --p-accent: var(--pp-accent); --p-wash: var(--pp-wash); }
 
 /* Rocket Scooter Race is a browser toy, not a store app — it spans the grid so the
    difference is visible before you read the card. Also rescues the layout: five cards

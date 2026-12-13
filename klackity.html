@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klackity: Toy Machine Puzzles — Innovizea LLC</title>
+<meta name="description" content="Klackity is a toy-box chain-reaction puzzle for Android: place dominoes, balls, ramps and springs, tap Go, and ring the bell.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="/favicon.ico?v=drydock" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg?v=drydock" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=drydock">
+<meta property="og:title" content="Klackity: Toy Machine Puzzles">
+<meta property="og:description" content="Place a few pieces, tap Go, and watch the chain reaction ring the bell.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://innovizea.com/klackity.html">
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/mark.svg?v=drydock" alt="" width="26" height="26"><span>INNOVIZEA</span></a>
+    <nav>
+      <a href="consulting.html">Consulting</a>
+      <a href="/#products">Products</a>
+      <a href="support.html">Support</a>
+      <a href="policies.html">Privacy</a>
+    </nav>
+  </header>
+
+  <!-- JEFF: Klackity is in Play testing (and the name is still the trial name until the
+       DD-31 trademark search closes), so there is no store link yet, the same as Thunk.
+
+       /klackity/play/ is a BUILD ARTIFACT, not source. It is a plain `vite build` of
+       Games/DominoDrop, made with VITE_NO_SYNC=1, VITE_LIVE_ADS=0 and the Firebase and AdMob
+       values blanked, so it writes nothing to the friends database and carries no real ad
+       ids. Rebuild it the same way; do not hand-edit anything under /klackity/play/. -->
+
+  <style>
+    .demo-note { margin: 10px 0 0; font-size: 13px; color: var(--dim); }
+  </style>
+
+  <section class="hero">
+    <p class="eyebrow">Klackity: Toy Machine Puzzles · Android</p>
+    <h1>Build a toy-box chain reaction, and <span class="accent" style="color:var(--kl-accent)">ring the bell</span>.</h1>
+    <p>
+      Place dominoes, balls, ramps and springs, then tap Go. Dominoes topple, balls roll and
+      drop, springs launch them over walls, and if you got it right, the bell swings, rings
+      and the confetti flies.
+    </p>
+    <a class="cta" style="background: var(--kl-accent); color: #2a1030"
+       href="klackity/play/">Play it in your browser</a>
+    <p class="demo-note">
+      Free, no install: the real game, not a mock-up.
+    </p>
+
+    <div class="badges">
+      <span class="badge">Playable demo</span>
+      <span class="badge">In testing</span>
+      <span class="badge"><strong>64</strong> levels</span>
+      <span class="badge">Daily drop</span>
+      <span class="badge">No lives, ever</span>
+    </div>
+  </section>
+
+  <h2 class="section">Inside Klackity</h2>
+  <div class="shots">
+    <figure><img src="assets/shots/klackity-1.webp" alt="A level with a tray of pieces and glowing spots where a ramp can go" width="200" height="356" loading="lazy"><figcaption>Place a few pieces</figcaption></figure>
+    <figure><img src="assets/shots/klackity-2.webp" alt="The chain reaction running: a ball drops between shelves towards the bell" width="200" height="356" loading="lazy"><figcaption>Tap Go and watch it run</figcaption></figure>
+    <figure><img src="assets/shots/klackity-3.webp" alt="The win screen: the bell rings, three stars, rang it with 3 pieces, that's par" width="200" height="356" loading="lazy"><figcaption>Ding! Three stars at par</figcaption></figure>
+    <figure><img src="assets/shots/klackity-4.webp" alt="The daily drop, one new board a day" width="200" height="356" loading="lazy"><figcaption>The daily drop</figcaption></figure>
+  </div>
+
+  <h2 class="section">What makes it different</h2>
+  <ul class="services">
+
+    <li class="service">
+      <h3>No preview, just try it</h3>
+      <p>
+        Nothing shows you where things will go before you press Go. Try it, watch what
+        happens, move a piece and try again.
+      </p>
+    </li>
+
+    <li class="service">
+      <h3>Fewer pieces, more stars</h3>
+      <p>
+        Every level has a best solution. Ring the bell with as few pieces as you can and see
+        if you can find it.
+      </p>
+    </li>
+
+    <li class="service">
+      <h3>64 levels, one trick at a time</h3>
+      <p>
+        A short lesson for every trick, building up to double bells that need two hits close
+        together.
+      </p>
+    </li>
+
+    <li class="service">
+      <h3>The daily drop</h3>
+      <p>
+        One new board a day, the same for everyone.
+      </p>
+    </li>
+
+    <li class="service">
+      <h3>Free retries, and your layout stays put</h3>
+      <p>
+        Retry as many times as you like without rebuilding. No lives, no energy, no timers.
+      </p>
+    </li>
+
+    <li class="service">
+      <h3>Help when you're stuck</h3>
+      <p>
+        Watch an ad for one extra piece. Using it costs one star, so the best score is always
+        the one you found yourself.
+      </p>
+    </li>
+
+  </ul>
+
+  <h2 class="section">Good to know</h2>
+  <div class="callout">
+    <p>
+      Klackity is free with ads: sometimes one between levels, and an optional one for an extra
+      piece.
+    </p>
+    <p>
+      Klackity has its own privacy policy:
+      <a href="klackity-privacy.html">Klackity privacy policy</a>.
+    </p>
+    <p>
+      Questions or a level that looks wrong:
+      <a href="mailto:support@innovizea.com?subject=Klackity">support@innovizea.com</a>.
+    </p>
+  </div>
+
+  <footer>
+    <span>© 2026 Innovizea LLC</span>
+    <span>
+      <a href="klackity-privacy.html">Klackity privacy</a> ·
+      <a href="support.html">Support</a> ·
+      <a href="mailto:support@innovizea.com">support@innovizea.com</a>
+    </span>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PollenPop: Garden Chain Puzzle — Innovizea LLC</title>
+<meta name="description" content="PollenPop is a chain-reaction garden puzzle for Android: plant a few seeds, tap Bloom, and watch the whole garden open.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="/favicon.ico?v=drydock" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg?v=drydock" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=drydock">
+<meta property="og:title" content="PollenPop: Garden Chain Puzzle">
+<meta property="og:description" content="Plant a few seeds, tap Bloom, and watch the whole garden open in a chain.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://innovizea.com/pollenpop.html">
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/mark.svg?v=drydock" alt="" width="26" height="26"><span>INNOVIZEA</span></a>
+    <nav>
+      <a href="consulting.html">Consulting</a>
+      <a href="/#products">Products</a>
+      <a href="support.html">Support</a>
+      <a href="policies.html">Privacy</a>
+    </nav>
+  </header>
+
+  <!-- JEFF: PollenPop is in Play testing, so there is no store link yet, the same as Thunk.
+
+       /pollenpop/play/ is a BUILD ARTIFACT, not source. It is a plain `vite build` of
+       Games/FlowerGarden, made with VITE_NO_SYNC=1, VITE_LIVE_ADS=0 and the Firebase values
+       blanked. LIVE_UNITS in src/config/adUnits.ts holds the real AdMob ids as source
+       constants, so the build also runs a transform that blanks them (Jeff, 2026-12-12: no
+       real ad id in this public repo); the bundle carries only Google's test ids. Rebuild it
+       the same way; do not hand-edit anything under /pollenpop/play/. -->
+
+  <style>
+    .demo-note { margin: 10px 0 0; font-size: 13px; color: var(--dim); }
+  </style>
+
+  <section class="hero">
+    <p class="eyebrow">PollenPop: Garden Chain Puzzle · Android</p>
+    <h1>Plant a few seeds. Tap Bloom. Watch the <span class="accent" style="color:var(--pp-accent)">whole garden</span> open.</h1>
+    <p>
+      A flower that blooms wakes other flowers, and they wake more. Your job is to bloom every
+      one, with as few seeds as you can.
+    </p>
+    <a class="cta" style="background: var(--pp-accent); color: #2a0b1e"
+       href="pollenpop/play/">Play it in your browser</a>
+    <p class="demo-note">
+      Free, no install: the real game, not a mock-up.
+    </p>
+
+    <div class="badges">
+      <span class="badge">Playable demo</span>
+      <span class="badge">In testing</span>
+      <span class="badge"><strong>35</strong> gardens</span>
+      <span class="badge">Daily + endless</span>
+      <span class="badge">No lives, ever</span>
+    </div>
+  </section>
+
+  <h2 class="section">Inside PollenPop</h2>
+  <div class="shots">
+    <figure><img src="assets/shots/pollenpop-1.webp" alt="A garden mid-cascade: daisies, a tulip and sprouts waking each other across the grid" width="200" height="356" loading="lazy"><figcaption>One bloom wakes the next</figcaption></figure>
+    <figure><img src="assets/shots/pollenpop-2.webp" alt="A Garden Paths level with pots to fill and a tray of flowers to place" width="200" height="356" loading="lazy"><figcaption>Garden Paths: build it yourself</figcaption></figure>
+    <figure><img src="assets/shots/pollenpop-3.webp" alt="The win screen: Full bloom, par, three stars" width="200" height="356" loading="lazy"><figcaption>Full bloom at par</figcaption></figure>
+    <figure><img src="assets/shots/pollenpop-4.webp" alt="The garden style picker: Toy box, Storybook and Paper cut" width="200" height="356" loading="lazy"><figcaption>Three garden styles</figcaption></figure>
+  </div>
+
+  <h2 class="section">What makes it different</h2>
+  <ul class="services">
+
+    <li class="service">
+      <h3>Every flower has its own reach</h3>
+      <p>
+        Daisy wakes the four flowers beside it, tulip its four corners, sunflower shines in a
+        straight line to the edge unless a weed is in the way, and rose opens only when two
+        different flowers reach it.
+      </p>
+    </li>
+
+    <li class="service">
+      <h3>Build the garden yourself</h3>
+      <p>
+        In Garden Paths you get a tray of flowers and an empty plot. Choose where they go, fill
+        every pot, water every stone, then plant your seeds.
+      </p>
+    </li>
+
+    <li class="service">
+      <h3>Three stars for par</h3>
+      <p>
+        Every level has a par: the fewest seeds that can win it, worked out exactly. Match it
+        for three stars.
+      </p>
+    </li>
+
+    <li class="service">
+      <h3>Plenty to play</h3>
+      <p>
+        Fifteen gardens to learn the flowers, twenty Garden Paths, a new Daily every day, and
+        an endless garden once you have cleared Garden Paths level 10.
+      </p>
+    </li>
+
+    <li class="service">
+      <h3>Three garden styles</h3>
+      <p>
+        Start in Toy box, then earn stars to unlock Storybook and Paper cut.
+      </p>
+    </li>
+
+    <li class="service">
+      <h3>No lives, no timers, no account</h3>
+      <p>
+        Retry as often as you like. No sign-up, and the puzzles work without a connection.
+      </p>
+    </li>
+
+  </ul>
+
+  <h2 class="section">Good to know</h2>
+  <div class="callout">
+    <p>
+      PollenPop is free and shows ads: sometimes one between levels, never during one. If you
+      are stuck you can watch an ad for one extra seed, and a win with it earns one star fewer.
+    </p>
+    <p>
+      PollenPop has its own privacy policy:
+      <a href="pollenpop-privacy.html">PollenPop privacy policy</a>.
+    </p>
+    <p>
+      Questions or a garden that looks wrong:
+      <a href="mailto:support@innovizea.com?subject=PollenPop">support@innovizea.com</a>.
+    </p>
+  </div>
+
+  <footer>
+    <span>© 2026 Innovizea LLC</span>
+    <span>
+      <a href="pollenpop-privacy.html">PollenPop privacy</a> ·
+      <a href="support.html">Support</a> ·
+      <a href="mailto:support@innovizea.com">support@innovizea.com</a>
+    </span>
+  </footer>
+
+</div>
+</body>
+</html>
