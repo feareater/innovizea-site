@@ -55,6 +55,11 @@
   --kl-wash: linear-gradient(135deg, #ffe7a3, #d69e50);
   --pp-accent: #FF5FAE;
   --pp-wash: linear-gradient(135deg, #7ccfff, #843267);
+  /* Stackity from its store icon; Wordity has no icon yet, so a neutral blue. */
+  --st-accent: #F0B429;
+  --st-wash: linear-gradient(135deg, #2b3247, #1f2433);
+  --wd-accent: #8FA3E8;
+  --wd-wash: linear-gradient(135deg, #232C63, #10153a);
 }
 
 * { box-sizing: border-box; }
@@ -282,6 +287,8 @@ h2.section .note {
 .p-gemlight  { --p-accent: var(--gl-accent); --p-wash: var(--gl-wash); }
 .p-klackity  { --p-accent: var(--kl-accent); --p-wash: var(--kl-wash); }
 .p-pollenpop { --p-accent: var(--pp-accent); --p-wash: var(--pp-wash); }
+.p-stackity  { --p-accent: var(--st-accent); --p-wash: var(--st-wash); }
+.p-wordity   { --p-accent: var(--wd-accent); --p-wash: var(--wd-wash); }
 
 /* Rocket Scooter Race is a browser toy, not a store app — it spans the grid so the
    difference is visible before you read the card. Also rescues the layout: five cards

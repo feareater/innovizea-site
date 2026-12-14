@@ -21,3 +21,7 @@ thunk/play/** -text
 # VITE_FIREBASE_*/VITE_ADMOB_* values blanked: no live database, no real ad ids.
 klackity/play/** -text
 pollenpop/play/** -text
+gemlight/play/** -text
+stackity/play/** -text
+wordity/play/** -text
+cardshark/play/** -text

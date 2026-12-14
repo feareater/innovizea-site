@@ -38,6 +38,17 @@
       <em>why</em> the correct play is correct, graded against the same engine the table
       itself plays by, so the coaching can never disagree with the game.
     </p>
+    <!-- /cardshark/play/ is a BUILD ARTIFACT: `npx expo export -p web` of
+         Games/CardShark-Suite/CardSharkHub with experiments.baseUrl "/cardshark/play", the
+         google-mobile-ads plugin dropped from app.json, the real AdMob unit ids in
+         src/adsConfig.js swapped for Google's test ids and the RevenueCat key in
+         src/iapConfig.js blanked, all in a scratch copy only. Web has no ads or billing
+         (ads.js / iap.js are the web stubs); progress lives in the browser's storage.
+         Rebuild it the same way; do not hand-edit anything under /cardshark/play/. -->
+    <a class="cta" style="background: var(--cs-accent); color: #1b1300" href="cardshark/play/">Play Card Shark in your browser</a>
+    <p style="margin: 10px 0 0; font-size: 13px; color: var(--dim)">
+      Free, no install: the Card Shark Hub with every table and the trainer. Virtual chips only.
+    </p>
     <div class="badges">
       <span class="badge"><strong>13</strong> games</span>
       <span class="badge"><strong>30+</strong> side bets</span>

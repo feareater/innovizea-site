@@ -30,18 +30,21 @@
   <!-- JEFF: Gemlight is in Play testing, so there is no store link yet, the same as Thunk.
        When it reaches production, add a Google Play .cta and drop the "In testing" badge.
 
-       THE DEMO IS HELD BACK (Jeff, 2026-12-12). In a browser the board draws as a 16px-wide
-       column: the board column has no width inside a row flex, in the game itself (its store
-       screenshots show the same squeeze). Once that is fixed in Games/Gemlight, publish the
-       demo at /gemlight/play/ the same way as Klackity's and PollenPop's (a plain `vite build`
-       with VITE_NO_SYNC=1, PLAY_TEST_ADS=1 and the Firebase values blanked), pin
-       `gemlight/play/** -text` in .gitattributes, and put back the .cta, the .demo-note and
-       the "Playable demo" badge.
+       /gemlight/play/ is a BUILD ARTIFACT, not source. It is a plain `vite build` of
+       Games/Gemlight (the game is now titled Prizzle in-app), made with VITE_NO_SYNC=1,
+       PLAY_TEST_ADS=1 and no credentials/ or .env files, so the bundle carries only Google's
+       test ad ids and no Firebase config. The board-width bug that held it back was fixed in
+       PP-74 (2026-12-14 build checked in Chromium at 412 x 860: level 1 draws full width).
+       Rebuild it the same way; do not hand-edit anything under /gemlight/play/.
 
        SCREENSHOTS ARE OFF too (Jeff, 2026-12-12): three of the four store shots showed the
        same squeezed board. When the game is fixed, take new store screenshots, make 420px
        WebPs as assets/shots/gemlight-1..4.webp, and put back an "Inside Gemlight" section
        with a .shots strip before "What makes it different", the same as klackity.html. -->
+
+  <style>
+    .demo-note { margin: 10px 0 0; font-size: 13px; color: var(--dim); }
+  </style>
 
   <section class="hero">
     <p class="eyebrow">Gemlight: Bend the Light · Android</p>
@@ -51,7 +54,13 @@
       from your tray so the light splits into red, green and blue and every gem glows in its
       own colour. The beam is always live, so you see every change the moment you make it.
     </p>
+    <a class="cta" style="background: var(--gl-accent); color: #0b1026"
+       href="gemlight/play/">Play it in your browser</a>
+    <p class="demo-note">
+      Free, no install: the real game, not a mock-up.
+    </p>
     <div class="badges">
+      <span class="badge">Playable demo</span>
       <span class="badge">In testing</span>
       <span class="badge"><strong>12</strong> teaching levels</span>
       <span class="badge">Then endless</span>
