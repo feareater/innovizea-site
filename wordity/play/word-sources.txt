@@ -1,0 +1,30 @@
+Wordity clue-bank sources
+
+Wordity's word lab uses Robyn Speer's wordfreq 3.1.1 to filter candidate words
+and compounds by familiarity. The game's alphabetical clue bank adds Wordity
+rules, an exclusion list and explanations. It contains no frequency scores,
+dictionary definitions or corpus passages.
+
+wordfreq source and data notices
+https://github.com/rspeer/wordfreq
+https://github.com/rspeer/wordfreq/blob/master/NOTICE.md
+
+Attribution for the upstream data
+Google Books Ngram Viewer — https://books.google.com/ngrams/
+Leeds Internet Corpus — https://corpus.leeds.ac.uk/
+Wikipedia — https://www.wikipedia.org/
+ParaCrawl — https://paracrawl.eu/
+OpenSubtitles via OPUS — https://www.opensubtitles.org/
+SUBTLEX-US and SUBTLEX-UK are freely available. Credit goes to Marc Brysbaert,
+Boris New, Walter J. B. van Heuven, Pawel Mandera and Emmanuel Keuleers.
+https://crr.ugent.be/programs-data/subtitle-frequencies
+
+The wordfreq data license and the license for the filtered wordfreq-derived
+portion of this clue bank are CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Spelling is cross-checked against GCIDE 0.53 and FreeBSD web2 headwords via
+Matt Wiens's english-words 2.0.2.
+https://pypi.org/project/english-words/2.0.2/
+https://gcide.gnu.org.ua/
+https://cgit.freebsd.org/src/tree/share/dict/web2
