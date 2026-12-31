@@ -189,3 +189,43 @@ is now inside an image, where it cannot be grepped and will not be noticed when
 it changes. It is here because pricing is the strongest single asset in the ad
 kit and the point of the page is to test the kit — but if the price moves, this
 image is the thing that will be wrong, and nothing will point at it.
+
+---
+
+## EPIC-4 · Klackity's pages for the hard-levels release
+**Goal** innovizea.com's Klackity page and privacy policy describe the game as it now is (hard levels, banner ads, live friends), and Klackity's invite links can open the app
+
+Opened 2026-12-30 from the Games chat (Klackity's DD-75). Klackity's game page (`klackity.html`) and privacy policy (`klackity-privacy.html`) went live on 2026-12-14, before the banner ad, live friends and the hard levels. Klackity's own repo regenerates both (its DD-110 runs `npm run site:bundle`, writing `D:\Documents\Projects\Games\DominoDrop\site-bundle\`); this epic brings them onto the site. Pushing `main` publishes the site (GitHub Pages). Out: any other page, moving any existing path.
+
+### SITE-10 · Update Klackity's game page and privacy policy from its site bundle
+**Status** NEXT · **Owner** JEFF · **Size** S · **Otto** failed · **Tokens est** 368k · **Tokens actual** 59k weighted tokens ($0.16)
+
+**Scope** in: `klackity.html`, `klackity-privacy.html`, Klackity's images, the sitemap if a page is added · out: other pages, moving paths, the app itself
+**Files** klackity.html, klackity-privacy.html, klackity/, sitemap.xml
+**Steps**
+1. Check that Klackity's DD-110 is DONE (its backlog: `D:\Documents\Projects\Games\DominoDrop\BACKLOG.md`) and that `D:\Documents\Projects\Games\DominoDrop\site-bundle\` holds the regenerated privacy page and game page; if not, stop without changes and say so.
+2. Copy the bundle's privacy page over `klackity-privacy.html` and its game page over `klackity.html`, keeping both paths (they are the URLs Klackity and its store listing use); put any new images under `klackity/` and fix their links.
+3. Keep the site's own header, footer and styles as the existing Klackity pages use them; check every link on both pages resolves within the repo or to a live Play or innovizea URL.
+**Acceptance**
+- Both pages show the new content (the privacy policy names the banner ad and live friends with Delete my data; the game page shows the new screenshots), at the same two paths
+**Tests** none (static site)
+**Decided** the paths stay `klackity.html` and `klackity-privacy.html`; Klackity's app is changed to point at `klackity-privacy.html` in its DD-110 (Jeff, 2026-12-30)
+
+Runs after DD-110 (Domino Drop)
+
+**2026-12-30** Otto failed at build: the builder made no changes Report: D:\Documents\Projects\Otto\runs\SITE-10-20261230-2137\REPORT.md
+
+**2026-12-30** failed at build: the builder made no changes
+
+### SITE-11 · Add Digital Asset Links so Klackity's invite links open the app
+**Status** NEXT · **Owner** CLAUDE · **Size** S · **Otto** yes
+
+**Scope** in: `.well-known/assetlinks.json` for `com.innovizea.klackity`, serving it from GitHub Pages · out: other apps' entries unless already known
+**Files** .well-known/assetlinks.json (new), .nojekyll
+**Steps**
+1. Generate the file with `node D:\Documents\Projects\Games\GameKit\tools\applinks.mjs --assetlinks <sha256>` (or write it by hand in Google's format) for package `com.innovizea.klackity`, using the app-signing SHA-256 Jeff gives under **Decided**; if none is given there yet, stop without changes and ask for it (Play Console → Test and release → App integrity → App signing).
+2. Make sure GitHub Pages serves `/.well-known/` (the repo already has `.nojekyll`, which lets dot-folders through; confirm).
+**Acceptance**
+- `/.well-known/assetlinks.json` lists `com.innovizea.klackity` with the app-signing fingerprint, as valid JSON
+**Tests** none (static site)
+**Decided** app links for Klackity's invites (Jeff, 2026-12-30)
