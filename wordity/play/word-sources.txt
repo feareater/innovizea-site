@@ -1,7 +1,7 @@
-Wordity clue-bank sources
+Wordhunch clue-bank sources
 
-Wordity's word lab uses Robyn Speer's wordfreq 3.1.1 to filter candidate words
-and compounds by familiarity. The game's alphabetical clue bank adds Wordity
+Wordhunch's word lab uses Robyn Speer's wordfreq 3.1.1 to filter candidate words
+and compounds by familiarity. The game's alphabetical clue bank adds Wordhunch
 rules, an exclusion list and explanations. It contains no frequency scores,
 dictionary definitions or corpus passages.
 

@@ -55,11 +55,13 @@
   --kl-wash: linear-gradient(135deg, #ffe7a3, #d69e50);
   --pp-accent: #FF5FAE;
   --pp-wash: linear-gradient(135deg, #7ccfff, #843267);
-  /* Stackity from its store icon; Wordity has no icon yet, so a neutral blue. */
+  /* Purehex (stackity), Wordhunch (wordity) and Chipville, from their store icons. */
   --st-accent: #F0B429;
   --st-wash: linear-gradient(135deg, #2b3247, #1f2433);
-  --wd-accent: #8FA3E8;
-  --wd-wash: linear-gradient(135deg, #232C63, #10153a);
+  --wd-accent: #45D1BC;
+  --wd-wash: linear-gradient(135deg, #ff8fb0, #ffd58a);
+  --cv-accent: #E6B422;
+  --cv-wash: linear-gradient(135deg, #b81d1d, #4a0c0c);
 }
 
 * { box-sizing: border-box; }
@@ -289,6 +291,7 @@ h2.section .note {
 .p-pollenpop { --p-accent: var(--pp-accent); --p-wash: var(--pp-wash); }
 .p-stackity  { --p-accent: var(--st-accent); --p-wash: var(--st-wash); }
 .p-wordity   { --p-accent: var(--wd-accent); --p-wash: var(--wd-wash); }
+.p-chipville { --p-accent: var(--cv-accent); --p-wash: var(--cv-wash); }
 
 /* Rocket Scooter Race is a browser toy, not a store app — it spans the grid so the
    difference is visible before you read the card. Also rescues the layout: five cards
@@ -575,3 +578,6 @@ footer a:hover { color: var(--text); text-decoration: underline; }
 /* A full-width figure for a shot whose detail does not survive a half-width
    column — the trade log is a dense table and is unreadable at 340px. */
 .ck-shots figure.wide { grid-column: 1 / -1; }
+
+/* The small line under a "Play it in your browser" button. */
+.demo-note { margin: 10px 0 0; font-size: 13px; color: var(--dim); }

@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prizzle: Bend the Light — Innovizea LLC</title>
-<meta name="description" content="Prizzle is a calm light puzzle for Android: turn mirrors and prisms so white light splits into colour and every gem glows. Fewer pieces, more stars.">
+<title>Prismglow: Light Puzzle — Innovizea LLC</title>
+<meta name="description" content="Prismglow is a calm light puzzle for Android: turn mirrors and prisms so white light splits into colour and every gem glows. Fewer pieces, more stars.">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="/favicon.ico?v=drydock" sizes="32x32">
 <link rel="icon" href="/assets/favicon.svg?v=drydock" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=drydock">
-<meta property="og:title" content="Prizzle: Bend the Light">
+<meta property="og:title" content="Prismglow: Light Puzzle">
 <meta property="og:description" content="Bend white light into colour and light every gem. Fewer pieces, more stars.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://innovizea.com/gemlight.html">
@@ -28,31 +28,26 @@
     </nav>
   </header>
 
-  <!-- NAME vs PATH: Gemlight was renamed Prizzle on 2026-12-14. This page, its privacy page and
+  <!-- NAME vs PATH: Gemlight was renamed Prizzle, then Prismglow (2026-12-29). This page, its privacy page and
        its /play/ folder keep the old file names on purpose: the privacy URL is registered in
        Play Console, and GitHub Pages has no server-side redirects. Only the visible name changed. -->
 
-  <!-- JEFF: Prizzle is in Play testing, so there is no store link yet, the same as Thunk.
+  <!-- JEFF: Prismglow is in Play testing, so there is no store link yet, the same as Thunk.
        When it reaches production, add a Google Play .cta and drop the "In testing" badge.
 
        /gemlight/play/ is a BUILD ARTIFACT, not source. It is a plain `vite build` of
-       Games/Gemlight (the game is now titled Prizzle in-app), made with VITE_NO_SYNC=1,
+       Games/Gemlight (the game is now titled Prismglow in-app), made with VITE_NO_SYNC=1,
        PLAY_TEST_ADS=1 and no credentials/ or .env files, so the bundle carries only Google's
        test ad ids and no Firebase config. The board-width bug that held it back was fixed in
        PP-74 (2026-12-14 build checked in Chromium at 412 x 860: level 1 draws full width).
-       Rebuild it the same way; do not hand-edit anything under /gemlight/play/.
-
-       SCREENSHOTS ARE OFF too (Jeff, 2026-12-12): three of the four store shots showed the
-       same squeezed board. When the game is fixed, take new store screenshots, make 420px
-       WebPs as assets/shots/gemlight-1..4.webp, and put back an "Inside Prizzle" section
-       with a .shots strip before "What makes it different", the same as klackity.html. -->
+       Rebuild it the same way; do not hand-edit anything under /gemlight/play/. -->
 
   <style>
     .demo-note { margin: 10px 0 0; font-size: 13px; color: var(--dim); }
   </style>
 
   <section class="hero">
-    <p class="eyebrow">Prizzle: Bend the Light · Android</p>
+    <p class="eyebrow">Prismglow: Light Puzzle · Android</p>
     <h1>Bend white light into <span class="accent" style="color:var(--gl-accent)">colour</span>, and light every gem.</h1>
     <p>
       A beam of white light enters the board. Turn mirrors, aim prisms and place a few pieces
@@ -72,6 +67,15 @@
       <span class="badge">No lives, ever</span>
     </div>
   </section>
+
+  <h2 class="section">Inside Prismglow</h2>
+  <div class="shots">
+    <figure><img src="assets/shots/gemlight-1.webp" alt="The Prismglow home screen: lessons, Daily, Endless, Style, Friends and Badges" width="200" height="356" loading="lazy"><figcaption>Lessons, Daily and Endless</figcaption></figure>
+    <figure><img src="assets/shots/gemlight-2.webp" alt="A prism splitting white light into red, green and blue beams" width="200" height="356" loading="lazy"><figcaption>A prism splits the light</figcaption></figure>
+    <figure><img src="assets/shots/gemlight-3.webp" alt="A yellow gem lit by a red beam and a green beam together" width="200" height="356" loading="lazy"><figcaption>Mixed gems need two colours</figcaption></figure>
+    <figure><img src="assets/shots/gemlight-4.webp" alt="Star gems lit by diagonal beams" width="200" height="356" loading="lazy"><figcaption>Star gems shine from their corners</figcaption></figure>
+    <figure><img src="assets/shots/gemlight-5.webp" alt="The badge list with silver and bronze ranks" width="200" height="356" loading="lazy"><figcaption>Badges to climb</figcaption></figure>
+  </div>
 
   <h2 class="section">What makes it different</h2>
   <ul class="services">
@@ -132,24 +136,29 @@
   <h2 class="section">Good to know</h2>
   <div class="callout">
     <p>
-      Prizzle is free, and ads are the only way it earns money: an ad can appear between
-      levels, never in the middle of a puzzle. You start with 3 hints, and an optional ad earns
-      one more. Each hint costs one star on that result, never below 1.
+      Prismglow is free, and ads are the only way it earns money: a banner at the bottom of the
+      screen, and an ad between levels after 6 levels or 8 minutes, whichever comes first, never
+      in the middle of a puzzle. You start with 3 hints, and an optional ad earns one more. Each
+      hint costs one star on that result, never below 1.
     </p>
     <p>
-      Prizzle has its own privacy policy:
-      <a href="gemlight-privacy.html">Prizzle privacy policy</a>.
+      Prismglow was called Prizzle, and before that Gemlight, while it was being tested. It is
+      the same game.
+    </p>
+    <p>
+      Prismglow has its own privacy policy:
+      <a href="gemlight-privacy.html">Prismglow privacy policy</a>.
     </p>
     <p>
       Questions or a board that looks wrong:
-      <a href="mailto:support@innovizea.com?subject=Prizzle">support@innovizea.com</a>.
+      <a href="mailto:support@innovizea.com?subject=Prismglow">support@innovizea.com</a>.
     </p>
   </div>
 
   <footer>
     <span>© 2026 Innovizea LLC</span>
     <span>
-      <a href="gemlight-privacy.html">Prizzle privacy</a> ·
+      <a href="gemlight-privacy.html">Prismglow privacy</a> ·
       <a href="support.html">Support</a> ·
       <a href="mailto:support@innovizea.com">support@innovizea.com</a>
     </span>

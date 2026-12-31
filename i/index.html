@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game invite — Innovizea LLC</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/styles.css">
+<script>
+  // Older builds send /i/?g=<game>&f=<friend>. Pass them on to the game's own invite page.
+  (function () {
+    var q = new URLSearchParams(location.search), g = q.get('g'), f = q.get('f');
+    if (['klackity', 'pollenpop', 'gemlight', 'stackity', 'wordity'].indexOf(g) < 0) return;
+    location.replace('/i/' + g + '/' + (/^[A-Za-z0-9_-]+$/.test(f || '') ? '?f=' + f : ''));
+  })();
+</script>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <h1>Which game is your invite for?</h1>
+    <p>
+      <a href="/i/klackity/">Klackity</a> ·
+      <a href="/i/pollenpop/">Petalsplash</a> ·
+      <a href="/i/stackity/">Purehex</a> ·
+      <a href="/i/wordity/">Wordhunch</a> ·
+      <a href="/i/gemlight/">Prismglow</a>
+    </p>
+  </section>
+</div>
+</body>
+</html>

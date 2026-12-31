@@ -10,6 +10,14 @@ index.html          company home — consulting first, products below
 consulting.html     Salesforce consulting practice
 games.html          the 13-game Card Shark hub, links to each Play listing
 thunk.html          Thunk: Shape Fit Puzzle
+gemlight.html       Prismglow (was Prizzle, Gemlight); demo at gemlight/play/
+klackity.html       Klackity; demo at klackity/play/
+pollenpop.html      Petalsplash (was Drippity, PollenPop); demo at pollenpop/play/
+stackity/           Purehex (was Stackity); page, policy and demo
+wordity/            Wordhunch (was Wordity); page, policy and demo
+chipville/          Chipville: Idle Casino; page and policy
+i/<game>/           friend-invite pages the game apps link to; the folder name is the game id
+                    ⚠ game ids, package ids and these paths never change when a game is renamed
 choptick.html       pointer to choptick.app (Choptick's real home)
 race/               Race to the Moon — the game, playable at /race/; see race/README.md
 policies.html       privacy hub — one card per product, links to each policy

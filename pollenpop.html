@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Drippity: Garden Chain Puzzle — Innovizea LLC</title>
-<meta name="description" content="Drippity is a chain-reaction garden puzzle for Android: plant a few seeds, tap Bloom, and watch the whole garden open.">
+<title>Petalsplash: Garden Puzzle — Innovizea LLC</title>
+<meta name="description" content="Petalsplash is a chain-reaction garden puzzle for Android: water a flower, and watch the whole garden open.">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="/favicon.ico?v=drydock" sizes="32x32">
 <link rel="icon" href="/assets/favicon.svg?v=drydock" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=drydock">
-<meta property="og:title" content="Drippity: Garden Chain Puzzle">
-<meta property="og:description" content="Plant a few seeds, tap Bloom, and watch the whole garden open in a chain.">
+<meta property="og:title" content="Petalsplash: Garden Puzzle">
+<meta property="og:description" content="One splash blooms the next: water a flower, watch the whole garden open.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://innovizea.com/pollenpop.html">
 <meta property="og:image" content="https://innovizea.com/assets/favicon-512.png">
@@ -28,11 +28,11 @@
     </nav>
   </header>
 
-  <!-- NAME vs PATH: PollenPop was renamed Drippity on 2026-12-14. This page, its privacy page and
+  <!-- NAME vs PATH: PollenPop was renamed Drippity, then Petalsplash (2026-12-29). This page, its privacy page and
        its /play/ folder keep the old file names on purpose: the privacy URL is registered in
        Play Console, and GitHub Pages has no server-side redirects. Only the visible name changed. -->
 
-  <!-- JEFF: Drippity is in Play testing, so there is no store link yet, the same as Thunk.
+  <!-- JEFF: Petalsplash is in Play testing, so there is no store link yet, the same as Thunk.
 
        /pollenpop/play/ is a BUILD ARTIFACT, not source. It is a plain `vite build` of
        Games/FlowerGarden, made with VITE_NO_SYNC=1, VITE_LIVE_ADS=0 and the Firebase values
@@ -46,11 +46,11 @@
   </style>
 
   <section class="hero">
-    <p class="eyebrow">Drippity: Garden Chain Puzzle · Android</p>
-    <h1>Plant a few seeds. Tap Bloom. Watch the <span class="accent" style="color:var(--pp-accent)">whole garden</span> open.</h1>
+    <p class="eyebrow">Petalsplash: Garden Puzzle · Android</p>
+    <h1>One splash blooms the next. Watch the <span class="accent" style="color:var(--pp-accent)">whole garden</span> open.</h1>
     <p>
-      A flower that blooms wakes other flowers, and they wake more. Your job is to bloom every
-      one, with as few seeds as you can.
+      A flower that blooms splashes other flowers, and a splash makes them bloom too. Choose
+      which flowers get a drop of water, pour, and bloom every one with as few drops as you can.
     </p>
     <a class="cta" style="background: var(--pp-accent); color: #2a0b1e"
        href="pollenpop/play/">Play it in your browser</a>
@@ -61,53 +61,55 @@
     <div class="badges">
       <span class="badge">Playable demo</span>
       <span class="badge">In testing</span>
-      <span class="badge"><strong>35</strong> gardens</span>
-      <span class="badge">Daily + endless</span>
+      <span class="badge">Gardens that never run out</span>
+      <span class="badge">A new Daily every day</span>
       <span class="badge">No lives, ever</span>
     </div>
   </section>
 
-  <h2 class="section">Inside Drippity</h2>
+  <h2 class="section">Inside Petalsplash</h2>
   <div class="shots">
-    <figure><img src="assets/shots/pollenpop-1.webp" alt="A garden mid-cascade: daisies, a tulip and sprouts waking each other across the grid" width="200" height="356" loading="lazy"><figcaption>One bloom wakes the next</figcaption></figure>
-    <figure><img src="assets/shots/pollenpop-2.webp" alt="A Garden Paths level with pots to fill and a tray of flowers to place" width="200" height="356" loading="lazy"><figcaption>Garden Paths: build it yourself</figcaption></figure>
-    <figure><img src="assets/shots/pollenpop-3.webp" alt="The win screen: Full bloom, par, three stars" width="200" height="356" loading="lazy"><figcaption>Full bloom at par</figcaption></figure>
-    <figure><img src="assets/shots/pollenpop-4.webp" alt="The garden style picker: Toy box, Storybook and Paper cut" width="200" height="356" loading="lazy"><figcaption>Three garden styles</figcaption></figure>
+    <figure><img src="assets/shots/pollenpop-1.webp" alt="The Petalsplash home screen with Play, Daily, Friends and the next badge" width="200" height="356" loading="lazy"><figcaption>One drop, whole garden</figcaption></figure>
+    <figure><img src="assets/shots/pollenpop-2.webp" alt="A chain of splashes running across the garden, times seven" width="200" height="356" loading="lazy"><figcaption>One splash blooms the next</figcaption></figure>
+    <figure><img src="assets/shots/pollenpop-3.webp" alt="A garden with empty pots and a tray of flowers to place" width="200" height="356" loading="lazy"><figcaption>Build the garden yourself</figcaption></figure>
+    <figure><img src="assets/shots/pollenpop-4.webp" alt="The win screen: Full bloom, par, three stars" width="200" height="356" loading="lazy"><figcaption>Full bloom at par</figcaption></figure>
+    <figure><img src="assets/shots/pollenpop-5.webp" alt="A finished garden in the Storybook style" width="200" height="356" loading="lazy"><figcaption>The Storybook style</figcaption></figure>
   </div>
 
   <h2 class="section">What makes it different</h2>
   <ul class="services">
 
     <li class="service">
-      <h3>Every flower has its own reach</h3>
+      <h3>Every flower has its own splash</h3>
       <p>
-        Daisy wakes the four flowers beside it, tulip its four corners, sunflower shines in a
+        Daisy splashes the four flowers beside it, tulip its four corners, sunflower sprays in a
         straight line to the edge unless a weed is in the way, and rose opens only when two
-        different flowers reach it.
+        different flowers splash it.
       </p>
     </li>
 
     <li class="service">
       <h3>Build the garden yourself</h3>
       <p>
-        In Garden Paths you get a tray of flowers and an empty plot. Choose where they go, fill
-        every pot, water every stone, then plant your seeds.
+        In some gardens you get a tray of flowers and an empty plot. Choose where they go, fill
+        every pot, splash every stone, then choose where to water.
       </p>
     </li>
 
     <li class="service">
       <h3>Three stars for par</h3>
       <p>
-        Every level has a par: the fewest seeds that can win it, worked out exactly. Match it
-        for three stars.
+        Every level has a par: the fewest drops that can win it, worked out exactly. Match it for
+        three stars.
       </p>
     </li>
 
     <li class="service">
-      <h3>Plenty to play</h3>
+      <h3>Gardens that never run out</h3>
       <p>
-        Fifteen gardens to learn the flowers, twenty Garden Paths, a new Daily every day, and
-        an endless garden once you have cleared Garden Paths level 10.
+        One long run of gardens starts gentle, teaches each new piece, then mixes it in: hedges,
+        bluebells, thistles, dandelions, frozen flowers, peonies, ponds, beehives and
+        snapdragons. A new Daily every day is the same for everyone.
       </p>
     </li>
 
@@ -130,23 +132,28 @@
   <h2 class="section">Good to know</h2>
   <div class="callout">
     <p>
-      Drippity is free and shows ads: sometimes one between levels, never during one. If you
-      are stuck you can watch an ad for one extra seed, and a win with it earns one star fewer.
+      Petalsplash is free and shows ads: a banner at the bottom of the screen, and sometimes a
+      full-screen ad between levels, never during one. If you are stuck you can watch an ad for
+      one extra drop, and a win with it earns one star fewer.
     </p>
     <p>
-      Drippity has its own privacy policy:
-      <a href="pollenpop-privacy.html">Drippity privacy policy</a>.
+      Petalsplash was called Drippity, and before that PollenPop, while it was being tested. It is
+      the same game.
+    </p>
+    <p>
+      Petalsplash has its own privacy policy:
+      <a href="pollenpop-privacy.html">Petalsplash privacy policy</a>.
     </p>
     <p>
       Questions or a garden that looks wrong:
-      <a href="mailto:support@innovizea.com?subject=Drippity">support@innovizea.com</a>.
+      <a href="mailto:support@innovizea.com?subject=Petalsplash">support@innovizea.com</a>.
     </p>
   </div>
 
   <footer>
     <span>© 2026 Innovizea LLC</span>
     <span>
-      <a href="pollenpop-privacy.html">Drippity privacy</a> ·
+      <a href="pollenpop-privacy.html">Petalsplash privacy</a> ·
       <a href="support.html">Support</a> ·
       <a href="mailto:support@innovizea.com">support@innovizea.com</a>
     </span>
