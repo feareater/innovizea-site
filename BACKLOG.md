@@ -198,7 +198,7 @@ image is the thing that will be wrong, and nothing will point at it.
 Opened 2026-12-30 from the Games chat (Klackity's DD-75). Klackity's game page (`klackity.html`) and privacy policy (`klackity-privacy.html`) went live on 2026-12-14, before the banner ad, live friends and the hard levels. Klackity's own repo regenerates both (its DD-110 runs `npm run site:bundle`, writing `D:\Documents\Projects\Games\DominoDrop\site-bundle\`); this epic brings them onto the site. Pushing `main` publishes the site (GitHub Pages). Out: any other page, moving any existing path.
 
 ### SITE-10 · Update Klackity's game page and privacy policy from its site bundle
-**Status** NEXT · **Owner** JEFF · **Size** S · **Otto** failed · **Tokens est** 368k · **Tokens actual** 59k weighted tokens ($0.16)
+**Status** BLOCKED · **Owner** JEFF · **Size** S · **Otto** needs-jeff · **Tokens est** 368k · **Tokens actual** 59k weighted tokens ($0.16)
 
 **Scope** in: `klackity.html`, `klackity-privacy.html`, Klackity's images, the sitemap if a page is added · out: other pages, moving paths, the app itself
 **Files** klackity.html, klackity-privacy.html, klackity/, sitemap.xml
@@ -217,8 +217,10 @@ Runs after DD-110 (Domino Drop)
 
 **2026-12-30** failed at build: the builder made no changes
 
+**2026-12-30** SITE-10 can't be built until Klackity's DD-110 is done, and DD-110 is itself parked behind DD-101 (both are LATER). What should happen to SITE-10 until then? QUESTION: SITE-10 can't be built until Klackity's DD-110 is done, and DD-110 is itself parked behind DD-101 (both are LATER). What should happen to SITE-10 until then? (options: Park SITE-10 as LATER, and set it back to NEXT · CLAUDE · Otto yes once DD-110 is DONE / Bring DD-101 and DD-110 forward now, then requeue SITE-10 / Drop the DD-110 check and publish the bundle that is in site-bundle now; recommendation: Park SITE-10 as LATER, and set it back to NEXT · CLAUDE · Otto yes once DD-110 is DONE; why: It matches your decision to hold DD-110 for the hard-levels build, stops Otto from failing on the same check again, and avoids publishing a privacy policy that DD-110 hasn't refreshed.)
+
 ### SITE-11 · Add Digital Asset Links so Klackity's invite links open the app
-**Status** NEXT · **Owner** CLAUDE · **Size** S · **Otto** yes
+**Status** BLOCKED · **Owner** JEFF · **Size** S · **Otto** needs-jeff · **Tokens est** 368k · **Tokens actual** 57k weighted tokens ($0.15)
 
 **Scope** in: `.well-known/assetlinks.json` for `com.innovizea.klackity`, serving it from GitHub Pages · out: other apps' entries unless already known
 **Files** .well-known/assetlinks.json (new), .nojekyll
@@ -229,3 +231,9 @@ Runs after DD-110 (Domino Drop)
 - `/.well-known/assetlinks.json` lists `com.innovizea.klackity` with the app-signing fingerprint, as valid JSON
 **Tests** none (static site)
 **Decided** app links for Klackity's invites (Jeff, 2026-12-30)
+
+**2026-12-30** Otto needs a decision: What is the app-signing SHA-256 fingerprint for `com.innovizea.klackity`?
+
+**2026-12-30** What is the app-signing SHA-256 fingerprint for `com.innovizea.klackity`? QUESTION: What is the app-signing SHA-256 fingerprint for `com.innovizea.klackity`? (options: Add it under SITE-11's **Decided** and requeue / Drop SITE-11; recommendation: Add it under SITE-11's **Decided** and requeue; why: `assetlinks.json` can't verify app links without the real Play app-signing fingerprint.)
+
+**2026-12-30** Decision (auto): options Add it under SITE-11's **Decided** and requeue / Drop SITE-11, chose Add it under SITE-11's **Decided** and requeue, because `assetlinks.json` can't verify app links without the real Play app-signing fingerprint.
