@@ -8,7 +8,7 @@ No build step, no dependencies. Plain HTML/CSS; deploy the repo root as-is.
 ```
 index.html          company home — consulting first, products below
 consulting.html     Salesforce consulting practice
-games.html          the 13-game Card Shark hub, links to each Play listing
+games.html          Card Shark: the 15-table Hub (#hub) and the 13 single games, links to each Play listing
 thunk.html          Thunk: Shape Fit Puzzle
 gemlight.html       Prismglow (was Prizzle, Gemlight); demo at gemlight/play/
 klackity.html       Klackity; demo at klackity/play/
