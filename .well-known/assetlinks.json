@@ -1,0 +1,18 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.innovizea.klackity",
+      "sha256_cert_fingerprints": ["AF:EC:1C:60:EF:08:FA:62:54:63:71:94:FB:F6:B7:B2:3B:5F:D0:B1:A0:00:6E:7C:E6:2B:26:68:1E:95:81:3B"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.innovizea.wordity",
+      "sha256_cert_fingerprints": ["75:B6:74:8C:B1:11:1B:60:C2:A6:8B:D6:BF:02:36:EC:4C:F4:9C:EE:8E:15:90:EC:EC:63:A9:22:3A:DC:F5:3A"]
+    }
+  }
+]
